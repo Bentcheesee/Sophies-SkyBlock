@@ -4,7 +4,7 @@
 		"supported_formats": [64,900],
 		"min_format": 64,
 		"max_format": 900,
-		"description":"§4Once again, I'm normal §7|§e Items by Bentcheesee"
+		"description":"§4Misc §7|§e Items by Bentcheesee"
 	},
 	"resource_pack_id": "SOPHIE_ITEMS",
 	"catharsis:pack/v1": {
