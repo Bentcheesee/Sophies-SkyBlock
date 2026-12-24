@@ -1,33 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 3,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/big_brain__3"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/armor"
 			},
 			{
-				"threshold": 4,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/big_brain__4"
-				}
-			},
-			{
-				"threshold": 5,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/big_brain__5"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/big_brain"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/big_brain__0"
-		}
+		]
 	}
 }

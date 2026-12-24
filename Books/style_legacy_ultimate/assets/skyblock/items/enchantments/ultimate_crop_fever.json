@@ -1,0 +1,16 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/books/farming_ulti"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_crop_fever"
+			}
+		]
+	},
+	"oversized_in_gui": true
+}

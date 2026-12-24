@@ -1,34 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 1,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_flowstate__1"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/tools"
 			},
 			{
-				"threshold": 2,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_flowstate__2"
-				}
-			},
-			{
-				"threshold": 3,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_flowstate__3"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_flowstate"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/ultimate_flowstate__0"
-		}
-	},
-	"oversized_in_gui": true
+		]
+	}
 }

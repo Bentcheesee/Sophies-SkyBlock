@@ -1,5 +1,6 @@
 # filetypes:
 *.zip
+*.cats
 
 # Internal License
 */LICENSE

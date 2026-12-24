@@ -1,0 +1,6 @@
+{
+	"parent": "sophie:item/numerics/template_ulti_numeric",
+	"textures": {
+		"layer0": "sophie:item/numerics/three_ulti"
+	}
+}

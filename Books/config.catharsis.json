@@ -1,0 +1,82 @@
+[
+	{
+		"type": "tab",
+		"title": "§bSophie's Enchants",
+		"options": [
+			{
+				"type": "separator",
+				"title": "§fCustomize §bSophie's Enchants §fhowever way you want!",
+				"description": ""
+			},
+			{
+				"type": "boolean",
+				"id": "sophie_book_animated",
+				"title": "§fAnimated Textures",
+				"description": "§fReplaces a few textures to no longer be animated when set to false.\n\n§cAnimated Textures automatically turn off if §eLegacy §cstyle is selected!",
+				"default": true
+			},
+			{
+				"type": "separator",
+				"title": "",
+				"description": ""
+			},
+			{
+				"type": "dropdown",
+				"id": "sophie_book_style",
+				"title": "§eB§ao§bo§ek §aS§bt§ey§al§be",
+				"description": "§fChanges the texture of the book background.\n\n§bSophie §fstyle is default, §eLegacy §fis old/outdated textures, §aVanilla §fhas Minecraft's textures.",
+				"options": [
+					{
+						"value": "sophie",
+						"text": "§bSophie",
+						"default": true
+					},
+					{
+						"value": "legacy",
+						"text": "§eLegacy"
+					},
+					{
+						"value": "vanilla",
+						"text": "§aVanilla"
+					}
+				]
+			},
+			{
+				"type": "separator",
+				"title": "",
+				"description": ""
+			},
+			{
+				"type": "boolean",
+				"id": "sophie_book_numericals",
+				"title": "§fNumerics",
+				"description": "§fEnables numbers baked into bottom right of textures for Enchant Level.",
+				"default": true
+			},
+			{
+				"type": "separator",
+				"title": "",
+				"description": ""
+			},
+			{
+				"type": "boolean",
+				"id": "sophie_book_ultimates",
+				"title": "§dUltimate §fOutline",
+				"description": "§fAdds an outline around §dUltimate §fenchants to better separate them visually.",
+				"default": false
+			},
+			{
+				"type": "separator",
+				"title": "",
+				"description": ""
+			},
+			{
+				"type": "boolean",
+				"id": "sophie_book_glint",
+				"title": "§fUnintrusive Glint",
+				"description": "§fChanges the enchant glint to something much less intrusive.",
+				"default": true
+			}
+		]
+	}
+]
