@@ -1,19 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 1,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/absorb__1"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/foraging"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/absorb"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/absorb__0"
-		}
+		]
 	}
 }

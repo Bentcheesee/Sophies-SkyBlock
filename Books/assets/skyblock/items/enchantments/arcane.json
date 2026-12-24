@@ -1,54 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 1,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/arcane__1"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/weaponry"
 			},
 			{
-				"threshold": 2,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/arcane__2"
-				}
-			},
-			{
-				"threshold": 3,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/arcane__3"
-				}
-			},
-			{
-				"threshold": 4,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/arcane__4"
-				}
-			},
-			{
-				"threshold": 5,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/arcane__5"
-				}
-			},
-			{
-				"threshold": 6,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/arcane__6"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/arcane"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/arcane__0"
-		}
+		]
 	}
 }

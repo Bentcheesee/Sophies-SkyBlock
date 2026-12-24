@@ -1,48 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 1,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_missile__1"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/foraging"
 			},
 			{
-				"threshold": 2,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_missile__2"
-				}
-			},
-			{
-				"threshold": 3,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_missile__3"
-				}
-			},
-			{
-				"threshold": 4,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_missile__4"
-				}
-			},
-			{
-				"threshold": 5,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_missile__5"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_missile"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/ultimate_missile__0"
-		}
-	},
-	"oversized_in_gui": true
+		]
+	}
 }

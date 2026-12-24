@@ -1,27 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 4,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_habanero_tactics__4"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/armor"
 			},
 			{
-				"threshold": 5,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/ultimate_habanero_tactics__5"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_habanero_tactics"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/ultimate_habanero_tactics__0"
-		}
-	},
-	"oversized_in_gui": true
+		]
+	}
 }

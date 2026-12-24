@@ -1,6 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:model",
-		"model": "firmskyblock:item/maxed_enchant_book"
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/books/multi_ulti"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/maxed_enchant_book"
+			}
+		]
 	}
 }

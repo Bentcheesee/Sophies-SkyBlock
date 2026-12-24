@@ -1,54 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 1,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/pristine__1"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/tools"
 			},
 			{
-				"threshold": 2,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/pristine__2"
-				}
-			},
-			{
-				"threshold": 3,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/pristine__3"
-				}
-			},
-			{
-				"threshold": 4,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/pristine__4"
-				}
-			},
-			{
-				"threshold": 5,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/pristine__5"
-				}
-			},
-			{
-				"threshold": 6,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/pristine__6"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/pristine"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/pristine__0"
-		}
+		]
 	}
 }

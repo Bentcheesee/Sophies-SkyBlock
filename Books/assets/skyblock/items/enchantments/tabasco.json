@@ -1,33 +1,15 @@
 {
 	"model": {
-		"type": "minecraft:range_dispatch",
-		"property": "catharsis:enchanted_book_level",
-		"entries": [
+		"type": "minecraft:composite",
+		"models": [
 			{
-				"threshold": 1,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/tabasco__1"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/books/weaponry"
 			},
 			{
-				"threshold": 2,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/tabasco__2"
-				}
-			},
-			{
-				"threshold": 3,
-				"model": {
-					"type": "minecraft:model",
-					"model": "firmskyblock:item/tabasco__3"
-				}
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/tabasco"
 			}
-		],
-		"fallback": {
-			"type": "minecraft:model",
-			"model": "firmskyblock:item/tabasco__0"
-		}
+		]
 	}
 }

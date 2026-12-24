@@ -2,11 +2,191 @@
 	"pack":{
 		"min_format": 88,
 		"max_format": 900,
-		"description":"§cHotfix\n§eBooks by §bBentcheesee"
+		"description":"§dFull Catharsis Support!\n§eBooks by §bBentcheesee"
 	},
 	"resource_pack_id": "SOPHIE_BOOKS",
 	"catharsis:pack/v1": {
 		"id": "sophie_books",
-		"version": "2.3.3"
+		"version": "3.0.0",
+		"dependencies": {
+			"catharsis": ">=1.0.0-beta.22"
+		}
+	},
+	"fabric:overlays": {
+		"entries": [
+			{
+				"directory": "glint",
+				"condition": {
+					"condition": "catharsis:config",
+					"pack": "sophie_books",
+					"id": "sophie_book_glint"
+				}
+			},
+			{
+				"directory": "animated",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "fabric:not",
+							"value": {
+								"condition": "catharsis:config",
+								"pack": "sophie_books",
+								"id": "sophie_book_style",
+								"value": "legacy"
+							}
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_animated"
+						}
+					]
+				}
+			},
+			{
+				"directory": "style_legacy",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "fabric:not",
+							"value": {
+								"condition": "catharsis:config",
+								"pack": "sophie_books",
+								"id": "sophie_book_ultimates"
+							}
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_style",
+							"value": "legacy"
+						}
+					]
+				}
+			},
+			{
+				"directory": "ultimates",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "fabric:not",
+							"value": {
+								"condition": "catharsis:config",
+								"pack": "sophie_books",
+								"id": "sophie_book_style",
+								"value": "legacy"
+							}
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_ultimates"
+						}
+					]
+				}
+			},
+			{
+				"directory": "style_legacy_ultimate",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_style",
+							"value": "legacy"
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_ultimates"
+						}
+					]
+				}
+			},
+			{
+				"directory": "numerics",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "fabric:not",
+							"value": {
+								"condition": "catharsis:config",
+								"pack": "sophie_books",
+								"id": "sophie_book_ultimates"
+							}
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_numericals"
+						}
+					]
+				}
+			},
+			{
+				"directory": "numerics_ultimate",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_ultimates"
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_numericals"
+						}
+					]
+				}
+			},
+			{
+				"directory": "style_vanilla",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "fabric:not",
+							"value": {
+								"condition": "catharsis:config",
+								"pack": "sophie_books",
+								"id": "sophie_book_ultimates"
+							}
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_style",
+							"value": "vanilla"
+						}
+					]
+				}
+			},
+			{
+				"directory": "style_vanilla_ultimate",
+				"condition": {
+					"condition": "fabric:and",
+					"values": [
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_style",
+							"value": "vanilla"
+						},
+						{
+							"condition": "catharsis:config",
+							"pack": "sophie_books",
+							"id": "sophie_book_ultimates"
+						}
+					]
+				}
+			}
+		]
 	}
 }

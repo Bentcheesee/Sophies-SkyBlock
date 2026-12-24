@@ -1,0 +1,95 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/books/armor"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/counter_strike"
+			},
+			{
+				"type": "minecraft:range_dispatch",
+				"property": "catharsis:enchanted_book_level",
+				"entries": [
+					{
+						"threshold": 1,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/one"
+						}
+					},
+					{
+						"threshold": 2,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/two"
+						}
+					},
+					{
+						"threshold": 3,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/three"
+						}
+					},
+					{
+						"threshold": 4,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/four"
+						}
+					},
+					{
+						"threshold": 5,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/five"
+						}
+					},
+					{
+						"threshold": 6,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/six"
+						}
+					},
+					{
+						"threshold": 7,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/seven"
+						}
+					},
+					{
+						"threshold": 8,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/eight"
+						}
+					},
+					{
+						"threshold": 9,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/nine"
+						}
+					},
+					{
+						"threshold": 10,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/ten"
+						}
+					}
+				],
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "sophie:item/numerics/empty"
+				}
+			}
+		]
+	}
+}

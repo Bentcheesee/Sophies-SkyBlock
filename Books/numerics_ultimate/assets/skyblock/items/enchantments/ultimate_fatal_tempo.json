@@ -1,0 +1,96 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/books/weaponry_ulti"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_fatal_tempo"
+			},
+			{
+				"type": "minecraft:range_dispatch",
+				"property": "catharsis:enchanted_book_level",
+				"entries": [
+					{
+						"threshold": 1,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/one_ulti"
+						}
+					},
+					{
+						"threshold": 2,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/two_ulti"
+						}
+					},
+					{
+						"threshold": 3,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/three_ulti"
+						}
+					},
+					{
+						"threshold": 4,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/four_ulti"
+						}
+					},
+					{
+						"threshold": 5,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/five_ulti"
+						}
+					},
+					{
+						"threshold": 6,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/six_ulti"
+						}
+					},
+					{
+						"threshold": 7,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/seven_ulti"
+						}
+					},
+					{
+						"threshold": 8,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/eight_ulti"
+						}
+					},
+					{
+						"threshold": 9,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/nine_ulti"
+						}
+					},
+					{
+						"threshold": 10,
+						"model": {
+							"type": "minecraft:model",
+							"model": "sophie:item/numerics/ten_ulti"
+						}
+					}
+				],
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "sophie:item/numerics/empty"
+				}
+			}
+		]
+	},
+	"oversized_in_gui": true
+}

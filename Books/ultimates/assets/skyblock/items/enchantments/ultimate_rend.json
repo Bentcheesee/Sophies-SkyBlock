@@ -1,0 +1,16 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/books/weaponry_ulti"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_rend"
+			}
+		]
+	},
+	"oversized_in_gui": true
+}

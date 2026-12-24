@@ -1,0 +1,6 @@
+{
+	"parent": "sophie:item/books/template_ulti_book",
+	"textures": {
+		"layer0": "sophie:item/books/weaponry_ulti"
+	}
+}

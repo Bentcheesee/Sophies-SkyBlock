@@ -1,0 +1,16 @@
+{
+	"model": {
+		"type": "minecraft:composite",
+		"models": [
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/books/equipment_ulti"
+			},
+			{
+				"type": "minecraft:model",
+				"model": "sophie:item/enchants/ultimate_the_one"
+			}
+		]
+	},
+	"oversized_in_gui": true
+}
